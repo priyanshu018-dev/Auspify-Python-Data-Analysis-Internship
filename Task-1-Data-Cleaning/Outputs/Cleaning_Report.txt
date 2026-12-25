@@ -1,0 +1,59 @@
+Auspify | Netflix cleaning report
+Input rows: 8790
+Original exact duplicates: 0
+Duplicates removed after formatting: 0
+Verified exported rows: 8790
+Rows to review: 0
+Review IDs (first 20): 
+
+Cells changed before deduplication:
+show_id            0
+type               0
+title              1
+director        2588
+country          287
+date_added         0
+release_year       0
+rating             0
+duration           0
+listed_in          0
+
+Remaining blank cells:
+show_id         0.0
+type            0.0
+title           0.0
+director        0.0
+country         0.0
+date_added      0.0
+release_year    0.0
+rating          0.0
+duration        0.0
+listed_in       0.0
+
+Unknown labels:
+country      287.0
+director    2588.0
+rating         0.0
+type           0.0
+
+Content types:
+type
+Movie      6126
+TV Show    2664
+
+Ratings:
+rating
+TV-MA       3205
+TV-14       2157
+TV-PG        861
+R            799
+PG-13        490
+TV-Y7        333
+TV-Y         306
+PG           287
+TV-G         220
+NR            79
+G             41
+TV-Y7-FV       6
+NC-17          3
+UR             3
