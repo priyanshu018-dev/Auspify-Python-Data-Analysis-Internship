@@ -3,7 +3,7 @@
 ![Python](https://img.shields.io/badge/Python-3.12.10-blue)
 ![Domain](https://img.shields.io/badge/Domain-Data%20Analysis-orange)
 ![Status](https://img.shields.io/badge/Status-In%20Progress-yellow)
-![Progress](https://img.shields.io/badge/Tasks%20Completed-1%2F6-green)
+![Progress](https://img.shields.io/badge/Tasks%20Completed-2%2F6-green)
 
 ## Overview
 
@@ -26,12 +26,12 @@ I use Python to explore the Netflix catalog supplied by Auspify Technologies. Th
 
 ## Task Progress
 
-**1/6 tasks completed (16.67%)**
+**2/6 tasks completed (33.33%)**
 
 | Task | Task Name | Difficulty | Status |
 |---|---|---|---|
 | 01 | [Netflix Data Cleaning & Preparation](./Task-1-Data-Cleaning/) | Easy | ✅ Completed |
-| 02 | [Content Type Analysis Dashboard](./Task-2-Content-Type-Analysis/) | Easy | ⏳ Pending |
+| 02 | [Content Type Analysis Dashboard](./Task-2-Content-Type-Analysis/) | Easy | ✅ Completed |
 | 03 | [Country-Wise Netflix Content Analysis](./Task-3-Country-Wise-Analysis/) | Medium | ⏳ Pending |
 | 04 | [Trend Analysis by Release Year](./Task-4-Release-Year-Analysis/) | Medium | ⏳ Pending |
 | 05 | [Content Rating & Genre Analysis](./Task-5-Rating-Genre-Analysis/) | Advanced | ⏳ Pending |
@@ -42,6 +42,20 @@ I use Python to explore the Netflix catalog supplied by Auspify Technologies. Th
 The cleaning script retained all 8,790 records across 10 columns and standardized 2,876 cells. The export contains 6,126 movies and 2,664 TV shows. The script verified the saved CSV against the cleaned table.
 
 [Cleaning report](./Task-1-Data-Cleaning/Outputs/Cleaning_Report.txt) · [Execution screenshots](./Task-1-Data-Cleaning/Screenshots/)
+
+### Task 2 results
+
+The content type analysis dashboard compares 8,790 Netflix titles using a horizontal bar chart and a donut chart.
+
+| Content Type | Total Titles | Percentage |
+|---|---:|---:|
+| Movies | 6,126 | 69.69% |
+| TV Shows | 2,664 | 30.31% |
+| **Total** | **8,790** | **100%** |
+
+Movies account for approximately seven out of every ten titles in the supplied catalog, exceeding TV shows by 3,462 titles.
+
+[View Dashboard](./Task-2-Content-Type-Analysis/Outputs/Content_Type_Dashboard.png) | [Summary Report](./Task-2-Content-Type-Analysis/Outputs/Summary_Report.txt) | [Screenshots](./Task-2-Content-Type-Analysis/Screenshots/)
 
 ## Technologies and Tools
 

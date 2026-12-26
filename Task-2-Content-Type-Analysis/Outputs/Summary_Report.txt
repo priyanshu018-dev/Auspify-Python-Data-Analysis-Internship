@@ -1,0 +1,9 @@
+Netflix | Content type analysis
+Total titles: 8,790
+Movies: 6,126 (69.69%)
+TV shows: 2,664 (30.31%)
+
+Movies lead by 3,462 titles.
+The gap is 39.39 percentage points.
+Each unique show ID counts once. A series counts once regardless of season count.
+These shares describe catalog availability. Viewing preferences require audience data.
